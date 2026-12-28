@@ -18,15 +18,16 @@ impl Berwin {
             username: "TheBerwin",
             name: "Martin Filip",
             code: vec![
-                ("mobile", vec!["Flutter", "Dart", "Swift"]),
-                ("desktop", vec!["Flutter", "SwiftUI", "Python"]),
+                ("mobile", vec!["Flutter", "Dart", "Swift", "Java"]),
+                ("desktop", vec!["Flutter", "Electron", "SwiftUI", "Python"]),
                 ("web", vec!["JavaScript", "PHP", "HTML5", "CSS3"]),
                 ("browser", vec!["Tampermonkey", "CesiumJS"]),
                 ("embedded", vec!["C", "Monkey C", "Garmin Connect IQ"]),
                 ("scripting", vec!["Python", "PowerShell", "Shell"]),
                 ("hardware", vec!["FPV", "Analog cameras", "3D printing"]),
+                ("modeling", vec!["Fusion 360", "Blender"]),
                 ("design", vec!["Photoshop", "DaVinci Resolve", "Topaz AI"]),
-                ("tools", vec!["VS Code", "Fusion 360", "GitHub Actions"]),
+                ("tools", vec!["VS Code", "GitHub Actions"]),
             ],
             gaming: vec![
                 "Escape from Tarkov",
@@ -34,7 +35,6 @@ impl Berwin {
                 "Bodycam",
                 "GTA IV",
                 "GTA VI",
-                "Cyberpunk 2077",
             ],
         }
     }
