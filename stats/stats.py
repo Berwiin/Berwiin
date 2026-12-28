@@ -57,6 +57,9 @@ def draw(user):
         ("Stars", sum(r["stargazerCount"] for r in repos["nodes"])),
         ("Followers", user["followers"]["totalCount"]),
     ]
+    if not user["followers"]["totalCount"]:
+        days = [d for w in calendar["weeks"] for d in w["contributionDays"]][-31:]
+        numbers[3] = ("Active days in a month", sum(d["contributionCount"] > 0 for d in days))
     for i, (label, value) in enumerate(numbers):
         x, y = 72 + (i % 2) * 370, 58 + (i // 2) * 128
         pen.text((x, y), f"{value:,}".replace(",", " "), font=font("Bold", 60), fill=WHITE)
