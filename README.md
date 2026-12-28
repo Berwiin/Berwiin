@@ -5,7 +5,6 @@
 ```rust
 use std::fmt;
 
-#[allow(dead_code)]
 struct Berwin {
     username: &'static str,
     name: &'static str,
@@ -43,7 +42,18 @@ impl Berwin {
 
 impl fmt::Display for Berwin {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        write!(f, "{}", self.name)
+        writeln!(f, "{} ({})", self.name, self.username)?;
+
+        writeln!(f, "\nCode:")?;
+        for (category, items) in &self.code {
+            writeln!(f, "  {}: {}", category, items.join(", "))?;
+        }
+
+        writeln!(f, "\nGaming:")?;
+        for game in &self.gaming {
+            writeln!(f, "  - {game}")?;
+        }
+        Ok(())
     }
 }
 
