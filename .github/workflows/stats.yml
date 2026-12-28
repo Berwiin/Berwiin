@@ -20,6 +20,7 @@ jobs:
       - run: python stats/stats.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          STATS_USER: ${{ github.repository_owner }}
       - run: |
           git add stats/stats.webp
           git diff --cached --quiet && exit 0

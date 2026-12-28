@@ -8,7 +8,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).parent
-USER = os.environ.get("STATS_USER", "Berwiin")
+USER = os.environ.get("STATS_USER", "TheBerwin")
 QUERY = """query($login: String!) { user(login: $login) {
   followers { totalCount }
   contributionsCollection { contributionCalendar { totalContributions
