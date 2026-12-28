@@ -1,4 +1,4 @@
-<p align="center"><img src="img/berwin.webp" width="100%" alt="BERWIN, a short night drive animation"></p>
+<p align="center"><img src="img/berwin.svg" width="100%" alt="BERWIN, a short night drive animation"></p>
 
 <h3 align="center">Hi, I'm Martin. I make apps for phones and computers, and watch faces for Garmin.</h3>
 
@@ -73,15 +73,15 @@ fn main() {
 ## Languages
 
 <p align="center"><picture>
-<source media="(max-width: 600px)" srcset="img/languages-phone.webp">
-<img src="img/languages.webp" width="100%" alt="Languages: Dart, Swift, Python, JavaScript, Monkey C, C, Java, PHP, Shell, PowerShell, HTML5, CSS3">
+<source media="(max-width: 600px)" srcset="img/languages-phone.svg">
+<img src="img/languages.svg" width="100%" alt="Languages: Dart, Swift, Python, JavaScript, Monkey C, C, Java, PHP, Shell, PowerShell, HTML5, CSS3">
 </picture></p>
 
 ## Tools
 
 <p align="center"><picture>
-<source media="(max-width: 600px)" srcset="img/tools-phone.webp">
-<img src="img/tools.webp" width="100%" alt="Tools: Flutter, Connect IQ, Electron, Cesium, Tampermonkey, GitHub Actions, VS Code, Photoshop, DaVinci Resolve, Fusion 360, Blender, Topaz AI">
+<source media="(max-width: 600px)" srcset="img/tools-phone.svg">
+<img src="img/tools.svg" width="100%" alt="Tools: Flutter, Connect IQ, Electron, Cesium, Tampermonkey, GitHub Actions, VS Code, Photoshop, DaVinci Resolve, Fusion 360, Blender, Topaz AI">
 </picture></p>
 
 ## Activity
